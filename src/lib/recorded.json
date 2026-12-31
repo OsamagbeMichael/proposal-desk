@@ -1,0 +1,1357 @@
+{
+ "2d22a06d4aa4e43ff50ca2905b58116d7a150e6e43ba8a42ece48b997749d46d": {
+  "claims": [
+   {
+    "text": "Our professional liability insurance is $2,000,000 per claim and $4,000,000 in total for the policy year.",
+    "proof": [
+     {
+      "file": "certificate-insurance",
+      "quote": "Professional liability: $2,000,000 per claim and $4,000,000 in total for the policy year."
+     }
+    ]
+   },
+   {
+    "text": "Our commercial general liability insurance is $5,000,000 per occurrence.",
+    "proof": [
+     {
+      "file": "certificate-insurance",
+      "quote": "Commercial general liability: $5,000,000 per occurrence."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "f6f54958a76cacc3ae095b11b154e4d40e45464ca78e7280a710c7b529061009": {
+  "claims": [
+   {
+    "text": "Quiet Ground Geotechnical Inc. is authorized to offer professional engineering services to the public in Ontario.",
+    "proof": [
+     {
+      "file": "certificate-peo",
+      "quote": "Quiet Ground Geotechnical Inc. is authorized to offer professional engineering services to the public in Ontario."
+     }
+    ]
+   },
+   {
+    "text": "The engineer responsible for the work is Maren Kowalski, P.Eng., and our certificate is valid until March 31, 2027.",
+    "proof": [
+     {
+      "file": "certificate-peo",
+      "quote": "The engineer responsible for the work is Maren Kowalski, P.Eng."
+     },
+     {
+      "file": "certificate-peo",
+      "quote": "This certificate is valid until March 31, 2027."
+     }
+    ]
+   },
+   {
+    "text": "Maren Kowalski has been licensed as a professional engineer in Ontario since 2006.",
+    "proof": [
+     {
+      "file": "cv-kowalski",
+      "quote": "Licensed as a professional engineer in Ontario since 2006."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "0c969ed8cff429997fd2c7ec99231936a56aa0f64a60e74242c655a1f985b96f": {
+  "claims": [
+   {
+    "text": "We were founded in Ottawa in 2011, and our office and laboratory are at the same Ottawa address.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "Quiet Ground Geotechnical was founded in Ottawa in 2011, and our office and laboratory are at the same Ottawa address."
+     }
+    ]
+   },
+   {
+    "text": "We are a team of eleven: four engineers, four field staff, two laboratory staff and one office manager.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "We are a team of eleven: four engineers, four field staff, two laboratory staff and one office manager."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "73780e73130653bacb8196cf03022b2f736d1591ae6b3918131fcc0659078b5d": {
+  "claims": [
+   {
+    "text": "Quiet Ground Geotechnical Inc. détient un certificat d'autorisation qui l'autorise à offrir des services d'ingénierie professionnelle au public en Ontario.",
+    "proof": [
+     {
+      "file": "certificate-peo",
+      "quote": "Quiet Ground Geotechnical Inc. is authorized to offer professional engineering services to the public in Ontario."
+     }
+    ]
+   },
+   {
+    "text": "Maren Kowalski, P.Eng., est responsable des travaux.",
+    "proof": [
+     {
+      "file": "certificate-peo",
+      "quote": "The engineer responsible for the work is Maren Kowalski, P.Eng."
+     }
+    ]
+   },
+   {
+    "text": "Ce certificat est valide jusqu'au 31 mars 2027.",
+    "proof": [
+     {
+      "file": "certificate-peo",
+      "quote": "This certificate is valid until March 31, 2027."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "bda99f85724b9b75ce4b8176a0abb60c19e4b32c2d864c8e4af169cc81c837f7": {
+  "claims": [
+   {
+    "text": "Notre assurance responsabilité professionnelle est de 2 000 000 $ par réclamation et de 4 000 000 $ au total pour l'année de la police.",
+    "proof": [
+     {
+      "file": "certificate-insurance",
+      "quote": "Professional liability: $2,000,000 per claim and $4,000,000 in total for the policy year."
+     }
+    ]
+   },
+   {
+    "text": "Notre assurance responsabilité civile générale est de 5 000 000 $ par événement.",
+    "proof": [
+     {
+      "file": "certificate-insurance",
+      "quote": "Commercial general liability: $5,000,000 per occurrence."
+     }
+    ]
+   },
+   {
+    "text": "Les polices couvrent la période du 1er juillet 2026 au 30 juin 2027.",
+    "proof": [
+     {
+      "file": "certificate-insurance",
+      "quote": "The policies run from July 1, 2026 to June 30, 2027."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "f7fc38667a288f91747cdb7948048e4f9cc968980ad88b9bba524e90dbf29aeb": {
+  "claims": [
+   {
+    "text": "If the project manager is away, Maren Kowalski takes over within one business day.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "If the project manager is away, Maren Kowalski takes over within one business day."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "0087c787d80a5a3d32f186bc18611731a2f3dc66a82a2cae2a5e8b37776ee22a": {
+  "claims": [
+   {
+    "text": "Notre firme a été fondée à Ottawa en 2011, et notre bureau et notre laboratoire se trouvent à la même adresse à Ottawa.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "Quiet Ground Geotechnical was founded in Ottawa in 2011, and our office and laboratory are at the same Ottawa address."
+     }
+    ]
+   },
+   {
+    "text": "Nous sommes une équipe de onze personnes : quatre ingénieurs, quatre personnes au travail de terrain, deux au laboratoire et une au bureau.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "We are a team of eleven: four engineers, four field staff, two laboratory staff and one office manager."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "2e2191ba0c4ae67cfe12b8ad5d9fea5802227ec9023c7e8c34c7bd7a1629730d": {
+  "claims": [
+   {
+    "text": "Si la personne chargée du projet est absente, Maren Kowalski prend la relève en moins d'un jour ouvrable.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "If the project manager is away, Maren Kowalski takes over within one business day."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "71b5b446b78c609ec129986420c3cce0a9828aa9561c31e4053d0b64f40aeb84": {
+  "claims": [
+   {
+    "text": "Each assignment has one project manager from start to finish.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "Each assignment has one project manager from start to finish."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Dele Adeyemi",
+   "question": "Who will be the project manager for this project, so we can describe their relevant experience?"
+  }
+ },
+ "a70568df6c48f5c607e49055f587c2968b1d89772a75fbaa26727620e5009393": {
+  "claims": [],
+  "ask": {
+   "who": "Dele Adeyemi",
+   "question": "Who will be the project manager for this proposed project, and which of their past projects are most relevant to it?"
+  }
+ },
+ "96381c7d0f3fd80209fba4ceaa4413bef686f516be4df460f2d514aff72436b9": {
+  "claims": [
+   {
+    "text": "Our workplace safety and insurance board clearance certificate, valid from August 20, 2026 to November 19, 2026, showed Quiet Ground Geotechnical Inc. registered with the board and its account in good standing.",
+    "proof": [
+     {
+      "file": "certificate-wsib",
+      "quote": "Quiet Ground Geotechnical Inc. is registered with the workplace safety and insurance board, and its account is in good standing."
+     },
+     {
+      "file": "certificate-wsib",
+      "quote": "This clearance is valid from August 20, 2026 to November 19, 2026."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Our workplace safety and insurance board clearance certificate expired on November 19, 2026. Do we have a renewed certificate we can send to the client?"
+  }
+ },
+ "b400963a29218737ad42c1efe1ef85f271c40fc247b8c6644873fd67e1dd5021": {
+  "claims": [
+   {
+    "text": "Quiet Ground Geotechnical Inc. était inscrite auprès de la commission de la sécurité professionnelle et de l'assurance contre les accidents du travail, et son compte était en règle; le certificat de décharge était valide du 20 août 2026 au 19 novembre 2026.",
+    "proof": [
+     {
+      "file": "certificate-wsib",
+      "quote": "Quiet Ground Geotechnical Inc. is registered with the workplace safety and insurance board, and its account is in good standing."
+     },
+     {
+      "file": "certificate-wsib",
+      "quote": "This clearance is valid from August 20, 2026 to November 19, 2026."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Our workplace insurance clearance certificate expired on November 19, 2026. Can you send the new certificate so we can show our account is currently in good standing?"
+  }
+ },
+ "1fda0f4474b626bf34c63b669f37cdb6449ee2ac27865248caad75ac15f5fb03": {
+  "claims": [
+   {
+    "text": "For the Township of Alder Reach, we carried out the geotechnical investigation for a new sanitary pumping station and 640 m of forcemain.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Client: Township of Alder Reach."
+     },
+     {
+      "file": "project-alder-reach",
+      "quote": "Quiet Ground carried out the geotechnical investigation for a new sanitary pumping station and 640 m of forcemain."
+     }
+    ]
+   },
+   {
+    "text": "Field work ran from May 6 to May 17, 2024, and the final report was issued on July 12, 2024.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Field work ran from May 6 to May 17, 2024, and the final report was issued on July 12, 2024."
+     }
+    ]
+   },
+   {
+    "text": "We drilled six boreholes to depths of 9 m to 18 m.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "We drilled six boreholes to depths of 9 m to 18 m."
+     }
+    ]
+   },
+   {
+    "text": "We recommended a sheet-pile cofferdam with a tremie seal so the wet well could be dug without the base heaving.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "We recommended a sheet-pile cofferdam with a tremie seal so the wet well could be dug without the base heaving."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "4b9bffb1c6f99e7c7d1edda0a77bdd8c74d1a3de5bde0811719d5dca6ce6bd3d": {
+  "claims": [],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Our workplace safety and insurance board clearance certificate expired on November 19, 2026. Do we have a newer one we can send to the client?"
+  }
+ },
+ "b4d64ba6f95701959350faebe65febd96507ae3645bfe0ccefe255535c016ac0": {
+  "claims": [
+   {
+    "text": "Dele Adeyemi will be the project manager for the Canal Road pumping station for the Town of Marlow Falls.",
+    "proof": [
+     {
+      "file": "note-marlow-falls-bid",
+      "quote": "We decided to bid on the Canal Road pumping station for the Town of Marlow Falls."
+     },
+     {
+      "file": "note-marlow-falls-bid",
+      "quote": "Dele Adeyemi will be the project manager, and Tom Beauchesne will supervise the field work."
+     }
+    ]
+   },
+   {
+    "text": "Dele Adeyemi has managed 31 site investigations for municipal clients.",
+    "proof": [
+     {
+      "file": "cv-adeyemi",
+      "quote": "Has managed 31 site investigations for municipal clients."
+     }
+    ]
+   },
+   {
+    "text": "Dele was project manager for the Alder Reach pumping station in 2024.",
+    "proof": [
+     {
+      "file": "cv-adeyemi",
+      "quote": "Project manager for the Alder Reach pumping station, 2024."
+     }
+    ]
+   },
+   {
+    "text": "Dele also managed the geotechnical work for four other pumping stations between 2017 and 2023.",
+    "proof": [
+     {
+      "file": "cv-adeyemi",
+      "quote": "Managed the geotechnical work for four other pumping stations between 2017 and 2023."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "2c85ff9b89914f0c5a5a75ec4910393031548a2de65cbbc3d5ddd08973f497c6": {
+  "claims": [
+   {
+    "text": "Dele Adeyemi sera le chargé de projet pour la station de pompage de Canal Road, de la Ville de Marlow Falls.",
+    "proof": [
+     {
+      "file": "note-marlow-falls-bid",
+      "quote": "Dele Adeyemi will be the project manager, and Tom Beauchesne will supervise the field work."
+     }
+    ]
+   },
+   {
+    "text": "Dele Adeyemi a géré 31 études de site pour des clients municipaux.",
+    "proof": [
+     {
+      "file": "cv-adeyemi",
+      "quote": "Has managed 31 site investigations for municipal clients."
+     }
+    ]
+   },
+   {
+    "text": "Dele Adeyemi était chargé de projet pour la station de pompage d'Alder Reach en 2024, et a géré les travaux géotechniques de quatre autres stations de pompage entre 2017 et 2023.",
+    "proof": [
+     {
+      "file": "cv-adeyemi",
+      "quote": "Project manager for the Alder Reach pumping station, 2024."
+     },
+     {
+      "file": "cv-adeyemi",
+      "quote": "Managed the geotechnical work for four other pumping stations between 2017 and 2023."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "e296ffa39a86577fa007d2df4e08c8fd8fc60f5e883596c844536dff5a375253": {
+  "claims": [
+   {
+    "text": "Quiet Ground Geotechnical Inc. est inscrite auprès de la commission de la sécurité professionnelle et de l'assurance contre les accidents du travail, et son compte était en règle selon notre dernier certificat de décharge, valide du 20 août 2026 au 19 novembre 2026.",
+    "proof": [
+     {
+      "file": "certificate-wsib",
+      "quote": "Quiet Ground Geotechnical Inc. is registered with the workplace safety and insurance board, and its account is in good standing."
+     },
+     {
+      "file": "certificate-wsib",
+      "quote": "This clearance is valid from August 20, 2026 to November 19, 2026."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Our workplace insurance (WSIB) clearance certificate expired on November 19, 2026. Do we have a renewed certificate we can send to the client?"
+  }
+ },
+ "72f9145b9745c918d690ac5ded3220a1d77b26721196aa35e56ce31c45e1c3a3": {
+  "claims": [
+   {
+    "text": "Pour le Township of Alder Reach, nous avons réalisé l'étude géotechnique d'une nouvelle station de pompage d'eaux usées et de 640 m de conduite de refoulement.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Client: Township of Alder Reach."
+     },
+     {
+      "file": "project-alder-reach",
+      "quote": "Quiet Ground carried out the geotechnical investigation for a new sanitary pumping station and 640 m of forcemain."
+     }
+    ]
+   },
+   {
+    "text": "Les travaux de terrain ont eu lieu du 6 au 17 mai 2024, et le rapport final a été remis le 12 juillet 2024.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Field work ran from May 6 to May 17, 2024, and the final report was issued on July 12, 2024."
+     }
+    ]
+   },
+   {
+    "text": "Nous avons foré six sondages à des profondeurs de 9 m à 18 m.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "We drilled six boreholes to depths of 9 m to 18 m."
+     }
+    ]
+   },
+   {
+    "text": "Sous 2,1 m de remblai, le site repose sur de l'argile marine sensible jusqu'à 15,8 m de profondeur, et nous avons recommandé un batardeau de palplanches avec un bouchon de scellement (tremie) afin de creuser le puits humide sans soulèvement de la base.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Below 2.1 m of fill, the site is underlain by sensitive marine clay, also called Leda clay, to a depth of 15.8 m."
+     },
+     {
+      "file": "project-alder-reach",
+      "quote": "We recommended a sheet-pile cofferdam with a tremie seal so the wet well could be dug without the base heaving."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "6e63f91fd18bbe034aa28a75a237ab1de1062155d18c6abe1db6f222601d2d1a": {
+  "claims": [
+   {
+    "text": "For the Harrow Street bridge replacement, the client contact at the time was Marcus Oyelaran, Bridge Engineer, County of West Tamsin.",
+    "proof": [
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Client contact at the time: Marcus Oyelaran, Bridge Engineer, County of West Tamsin."
+     }
+    ]
+   },
+   {
+    "text": "We carried out the geotechnical study for a new water tower for the Municipalité de Lac-Doré, in Quebec.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "Client : Municipalité de Lac-Doré, au Québec."
+     },
+     {
+      "file": "projet-lac-dore",
+      "quote": "Quiet Ground a réalisé l'étude géotechnique pour un nouveau château d'eau de 38 m de hauteur."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Dele Adeyemi",
+   "question": "What are the current telephone numbers for Marcus Oyelaran (County of West Tamsin) and a contact at the Municipalité de Lac-Doré, and have both agreed to be references?"
+  }
+ },
+ "4eaa21598ac1819c1583a5a4693636e47dca0a923f6a496bdc505505837acc2b": {
+  "claims": [
+   {
+    "text": "On the Harrow Street bridge replacement, we drilled four boreholes, two at each abutment.",
+    "proof": [
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Four boreholes were drilled, two at each abutment."
+     }
+    ]
+   },
+   {
+    "text": "We reached limestone bedrock at 11.2 m and cored 4.5 m of rock in every hole with HQ-size equipment.",
+    "proof": [
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Limestone bedrock was reached at 11.2 m, and 4.5 m of rock was cored in every hole with HQ-size equipment."
+     }
+    ]
+   },
+   {
+    "text": "Average core recovery was 96 percent, and eight rock cores were tested for unconfined compressive strength.",
+    "proof": [
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Average core recovery was 96 percent."
+     },
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Eight rock cores were tested for unconfined compressive strength."
+     }
+    ]
+   },
+   {
+    "text": "Tom Beauchesne logged the rock core at the Harrow Street bridge in 2023.",
+    "proof": [
+     {
+      "file": "cv-beauchesne",
+      "quote": "Logged the rock core at the Harrow Street bridge in 2023."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "7bbda36207c71390aa19d8a1768fccb3932bc8828244e128cab0fcbdda0a2ea9": {
+  "claims": [
+   {
+    "text": "The Quiet Ground soil laboratory in Ottawa is certified for grain size, Atterberg limits, moisture content and Proctor density tests.",
+    "proof": [
+     {
+      "file": "certificate-laboratory",
+      "quote": "The Quiet Ground soil laboratory in Ottawa is certified for grain size, Atterberg limits, moisture content and Proctor density tests."
+     }
+    ]
+   },
+   {
+    "text": "The certifying body inspected the laboratory in April 2026.",
+    "proof": [
+     {
+      "file": "certificate-laboratory",
+      "quote": "The certifying body inspected the laboratory in April 2026."
+     }
+    ]
+   },
+   {
+    "text": "Rock strength and chemical tests are sent to outside accredited laboratories.",
+    "proof": [
+     {
+      "file": "certificate-laboratory",
+      "quote": "Rock strength and chemical tests are sent to outside accredited laboratories."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "c9ecfb703873516bf299bb45ef5e0c8205d8887cdd44a6710b8fa05f769f1c7d": {
+  "claims": [
+   {
+    "text": "Tom Beauchesne a décrit et consigné la carotte de roc au pont de la rue Harrow en 2023.",
+    "proof": [
+     {
+      "file": "cv-beauchesne",
+      "quote": "Logged the rock core at the Harrow Street bridge in 2023."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "e300441f9b2a918d008b88237d9bfbddf5d43e77339df5b4af51c9b2c2447f06": {
+  "claims": [
+   {
+    "text": "Nous avons réalisé l'étude géotechnique d'un nouveau château d'eau de 38 m de hauteur pour la Municipalité de Lac-Doré, au Québec.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "Client : Municipalité de Lac-Doré, au Québec."
+     },
+     {
+      "file": "projet-lac-dore",
+      "quote": "Quiet Ground a réalisé l'étude géotechnique pour un nouveau château d'eau de 38 m de hauteur."
+     }
+    ]
+   },
+   {
+    "text": "Sylvie Charbonneau était la chargée de projet.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "La chargée de projet était Sylvie Charbonneau, ing."
+     }
+    ]
+   },
+   {
+    "text": "Dele Adeyemi a géré 31 études de site pour des clients municipaux.",
+    "proof": [
+     {
+      "file": "cv-adeyemi",
+      "quote": "Has managed 31 site investigations for municipal clients."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Which two municipal clients (for example Lac-Doré) agree to be references, and what are their contact names and phone numbers?"
+  }
+ },
+ "6a73a8ee0a4397009e888b9fa59b44951a1d4a4d4cafa8abb6018afc7939899f": {
+  "claims": [
+   {
+    "text": "At the Alder Reach pumping station, the site was underlain by sensitive marine clay, also called Leda clay, to a depth of 15.8 m.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Below 2.1 m of fill, the site is underlain by sensitive marine clay, also called Leda clay, to a depth of 15.8 m."
+     }
+    ]
+   },
+   {
+    "text": "At Alder Reach we recommended a sheet-pile cofferdam with a tremie seal so the wet well could be dug without the base heaving.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "We recommended a sheet-pile cofferdam with a tremie seal so the wet well could be dug without the base heaving."
+     }
+    ]
+   },
+   {
+    "text": "The 2025 Mill Race slope failure was in sensitive marine clay, and we installed three inclinometers and four vibrating-wire piezometers, read weekly for ten weeks.",
+    "proof": [
+     {
+      "file": "project-mill-race-slope",
+      "quote": "The slide was in sensitive marine clay, and the failure surface was found 8.6 m below the crest."
+     },
+     {
+      "file": "project-mill-race-slope",
+      "quote": "We installed three inclinometers and four vibrating-wire piezometers, read weekly for ten weeks."
+     }
+    ]
+   },
+   {
+    "text": "Sylvie Charbonneau led the emergency response to the Mill Race slope failure in 2025, and Maren Kowalski was senior reviewer.",
+    "proof": [
+     {
+      "file": "cv-charbonneau",
+      "quote": "Led the emergency response to the Mill Race slope failure, 2025."
+     },
+     {
+      "file": "cv-kowalski",
+      "quote": "Senior reviewer for the Mill Race slope failure, 2025."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "6be49af1b56869a677ef679beb4658edff52aa48d4744351d3ad996f13ad2b0f": {
+  "claims": [
+   {
+    "text": "Au projet de la station de pompage Alder Reach, le site reposait, sous 2,1 m de remblai, sur de l'argile marine sensible, aussi appelée argile de Leda, jusqu'à une profondeur de 15,8 m.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Below 2.1 m of fill, the site is underlain by sensitive marine clay, also called Leda clay, to a depth of 15.8 m."
+     }
+    ]
+   },
+   {
+    "text": "Sur ce site, l'argile avait une sensibilité mesurée de 22.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "The clay lost most of its strength when disturbed, with a measured sensitivity of 22."
+     }
+    ]
+   },
+   {
+    "text": "Lors du glissement de Mill Race, survenu dans l'argile marine sensible, nous avons installé trois inclinomètres et quatre piézomètres à cordes vibrantes, lus chaque semaine pendant dix semaines.",
+    "proof": [
+     {
+      "file": "project-mill-race-slope",
+      "quote": "The slide was in sensitive marine clay, and the failure surface was found 8.6 m below the crest."
+     },
+     {
+      "file": "project-mill-race-slope",
+      "quote": "We installed three inclinometers and four vibrating-wire piezometers, read weekly for ten weeks."
+     }
+    ]
+   },
+   {
+    "text": "Sylvie Charbonneau a dirigé l'intervention d'urgence lors de la rupture de pente de Mill Race en 2025.",
+    "proof": [
+     {
+      "file": "cv-charbonneau",
+      "quote": "Led the emergency response to the Mill Race slope failure, 2025."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "bd30e7182c0fee34d26521edeb8714e6cdfdd1128ab5609a557baa730bf38fec": {
+  "claims": [
+   {
+    "text": "For the County of West Tamsin, the client contact at the time was Marcus Oyelaran, Bridge Engineer.",
+    "proof": [
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Client contact at the time: Marcus Oyelaran, Bridge Engineer, County of West Tamsin."
+     }
+    ]
+   },
+   {
+    "text": "For the Township of Alder Reach, the client contact at the time was Joanne Pruitt, Manager of Engineering.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Client contact at the time: Joanne Pruitt, Manager of Engineering, Township of Alder Reach."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "What are the current telephone numbers for Marcus Oyelaran (County of West Tamsin) and Joanne Pruitt (Township of Alder Reach), and are they still the right contacts and willing to be references?"
+  }
+ },
+ "0802c7c87bb54ed850f6bf43fa465ad84759ce619865f0c8f2ff8676a7cd43c6": {
+  "claims": [
+   {
+    "text": "We don't start any hole until public and private utility locates are complete and marked on the ground.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "No hole is started until public and private utility locates are complete and marked on the ground."
+     }
+    ]
+   },
+   {
+    "text": "The field supervisor walks the site with the locate sheets and moves any borehole that is within 1 m of a marked line.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "The field supervisor walks the site with the locate sheets and moves any borehole that is within 1 m of a marked line."
+     }
+    ]
+   },
+   {
+    "text": "The first 1.5 m of every borehole near buried services is dug by hand or with a vacuum truck.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "The first 1.5 m of every borehole near buried services is dug by hand or with a vacuum truck."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "12c749daa6ea60ea401e7c3be32106f0a3a08990885a000c5bb95f893ce328f3": {
+  "claims": [
+   {
+    "text": "Notre laboratoire de sols à Ottawa est certifié pour la granulométrie, les limites d'Atterberg, la teneur en eau et les essais de densité Proctor.",
+    "proof": [
+     {
+      "file": "certificate-laboratory",
+      "quote": "The Quiet Ground soil laboratory in Ottawa is certified for grain size, Atterberg limits, moisture content and Proctor density tests."
+     }
+    ]
+   },
+   {
+    "text": "L'organisme de certification a inspecté le laboratoire en avril 2026.",
+    "proof": [
+     {
+      "file": "certificate-laboratory",
+      "quote": "The certifying body inspected the laboratory in April 2026."
+     }
+    ]
+   },
+   {
+    "text": "Les essais de résistance de la roche et les essais chimiques sont envoyés à des laboratoires externes accrédités.",
+    "proof": [
+     {
+      "file": "certificate-laboratory",
+      "quote": "Rock strength and chemical tests are sent to outside accredited laboratories."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "ec24e973226e2fc6f18e51eea5d056dd9440633f8c5a1be13f17b86e38953312": {
+  "claims": [
+   {
+    "text": "Pour le remplacement du pont de la rue Harrow, la personne-ressource du client à l'époque était Marcus Oyelaran, ingénieur des ponts au comté de West Tamsin.",
+    "proof": [
+     {
+      "file": "project-harrow-street-bridge",
+      "quote": "Client contact at the time: Marcus Oyelaran, Bridge Engineer, County of West Tamsin."
+     }
+    ]
+   },
+   {
+    "text": "Pour la station de pompage d'Alder Reach, la personne-ressource du client à l'époque était Joanne Pruitt, gestionnaire du génie au canton d'Alder Reach.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Client contact at the time: Joanne Pruitt, Manager of Engineering, Township of Alder Reach."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "What are the current phone numbers for Marcus Oyelaran (County of West Tamsin) and Joanne Pruitt (Township of Alder Reach), and have they agreed to be references?"
+  }
+ },
+ "1680fd3d5d2ed3002bcab27733b42be68c123b40c201e0bab12316709ec3b456": {
+  "claims": [
+   {
+    "text": "Nous ne commençons aucun forage avant que le repérage des services publics et privés soit terminé et marqué au sol.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "No hole is started until public and private utility locates are complete and marked on the ground."
+     }
+    ]
+   },
+   {
+    "text": "Le superviseur de terrain parcourt le site avec les fiches de repérage et déplace tout forage situé à moins de 1 m d'une ligne marquée.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "The field supervisor walks the site with the locate sheets and moves any borehole that is within 1 m of a marked line."
+     }
+    ]
+   },
+   {
+    "text": "Les premiers 1,5 m de chaque forage près de services enfouis sont creusés à la main ou avec un camion d'aspiration.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "The first 1.5 m of every borehole near buried services is dug by hand or with a vacuum truck."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "de43896b1abd683d2047604fcc4aec637f243a85ba99ab5637a1c4e2bd546059": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "How many lost-time injuries has our firm had in the last three years, according to the injury log?"
+  }
+ },
+ "517e2758854eaf2ae022e61965da64cbb1f7dd7219239b1d9d3b31a403855d81": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "How many lost-time injuries did we have over the last three years, and where is that recorded (e.g., the office injury log)?"
+  }
+ },
+ "f04c0bd74d3370a5802bb94e3f7085c49b3f6e23550092d6e0cf87f259afa87f": {
+  "claims": [
+   {
+    "text": "At the Mill Race slope failure, the slide was in sensitive marine clay, and the failure surface was found 8.6 m below the crest.",
+    "proof": [
+     {
+      "file": "project-mill-race-slope",
+      "quote": "The slide was in sensitive marine clay, and the failure surface was found 8.6 m below the crest."
+     }
+    ]
+   },
+   {
+    "text": "On that project we installed three inclinometers and four vibrating-wire piezometers, read weekly for ten weeks.",
+    "proof": [
+     {
+      "file": "project-mill-race-slope",
+      "quote": "We installed three inclinometers and four vibrating-wire piezometers, read weekly for ten weeks."
+     }
+    ]
+   },
+   {
+    "text": "At the Alder Reach pumping station, the site is underlain by sensitive marine clay, also called Leda clay, to a depth of 15.8 m, with a measured sensitivity of 22.",
+    "proof": [
+     {
+      "file": "project-alder-reach",
+      "quote": "Below 2.1 m of fill, the site is underlain by sensitive marine clay, also called Leda clay, to a depth of 15.8 m."
+     },
+     {
+      "file": "project-alder-reach",
+      "quote": "The clay lost most of its strength when disturbed, with a measured sensitivity of 22."
+     }
+    ]
+   },
+   {
+    "text": "Maren Kowalski gives a yearly guest lecture on slope stability in sensitive clay.",
+    "proof": [
+     {
+      "file": "cv-kowalski",
+      "quote": "Gives a yearly guest lecture on slope stability in sensitive clay."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "7b7a2ea91302a5313781813f58725e7ac567d0cf527ff0515c4e63fd20788c2f": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "How many lost-time injuries did we have in the last three years, and where is that recorded (the office injury log)?"
+  }
+ },
+ "7e6af2f46c3e19eab13fbf15ca90e7db5e95065e88ec69675e41f8088aeb7717": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "How many lost-time injuries has our firm had in the last three years, and where in the injury log is that recorded?"
+  }
+ },
+ "02b2e2871cf7fc9b4136ea829109ded5556e25511af6fac3f1541a83a571723b": {
+  "claims": [
+   {
+    "text": "If soil smells of fuel or looks stained, drilling stops, the hole is covered and the project manager calls the client the same day.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "If soil smells of fuel or looks stained, drilling stops, the hole is covered and the project manager calls the client the same day."
+     }
+    ]
+   },
+   {
+    "text": "Cuttings from suspect ground are kept in sealed drums until test results are back.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "Cuttings from suspect ground are kept in sealed drums until test results are back."
+     }
+    ]
+   },
+   {
+    "text": "On the Cedar Loop Road reconstruction, fuel odour was noticed in borehole 14, drilling stopped at that location, the township was told the same afternoon, and samples were sent for petroleum hydrocarbon testing.",
+    "proof": [
+     {
+      "file": "project-cedar-loop-road",
+      "quote": "Fuel odour was noticed in borehole 14, beside a closed service station."
+     },
+     {
+      "file": "project-cedar-loop-road",
+      "quote": "Drilling stopped at that location, the township was told the same afternoon, and samples were sent for petroleum hydrocarbon testing."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "5bf933236f5682cec4179afd5be51a21f00f2baadf7abe14376b1f0a4fd8439f": {
+  "claims": [
+   {
+    "text": "Tom Beauchesne and three field technicians completed Standard First Aid with CPR on October 14, 2023.",
+    "proof": [
+     {
+      "file": "certificate-field-training",
+      "quote": "Tom Beauchesne and three field technicians completed Standard First Aid with CPR on October 14, 2023."
+     }
+    ]
+   },
+   {
+    "text": "Those first aid certificates are valid for three years.",
+    "proof": [
+     {
+      "file": "certificate-field-training",
+      "quote": "The first aid certificates are valid for three years."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "The field crew's first aid certificates from October 14, 2023 were valid for three years. Have they been renewed, and what are the new dates?"
+  }
+ },
+ "d690f15fffa433e0cdde564c8fad873de85bcc00c792eae1d1b9e81de9d0f850": {
+  "claims": [
+   {
+    "text": "Tom Beauchesne et trois techniciens de terrain ont suivi la formation Standard First Aid with CPR (premiers soins et RCR) le 14 octobre 2023.",
+    "proof": [
+     {
+      "file": "certificate-field-training",
+      "quote": "Tom Beauchesne and three field technicians completed Standard First Aid with CPR on October 14, 2023."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "The field crew's first aid certificates from October 14, 2023 were valid for three years. Have they been renewed, and what is the new date?"
+  }
+ },
+ "f4049edc48d3fb386468b91c441b59b2d64e9068abba76ddb328ecde0c370ca9": {
+  "claims": [
+   {
+    "text": "Si le sol sent le carburant ou semble taché, nous arrêtons le forage, nous couvrons le trou et le chargé de projet téléphone au client le jour même.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "If soil smells of fuel or looks stained, drilling stops, the hole is covered and the project manager calls the client the same day."
+     }
+    ]
+   },
+   {
+    "text": "Les déblais du sol suspect sont gardés dans des fûts scellés jusqu'au retour des résultats d'essais.",
+    "proof": [
+     {
+      "file": "manual-health-safety",
+      "quote": "Cuttings from suspect ground are kept in sealed drums until test results are back."
+     }
+    ]
+   },
+   {
+    "text": "Dans le projet Cedar Loop Road, une odeur de carburant a été remarquée dans le forage 14, le forage a été arrêté à cet endroit, le canton a été avisé l'après-midi même et des échantillons ont été envoyés pour des analyses d'hydrocarbures pétroliers.",
+    "proof": [
+     {
+      "file": "project-cedar-loop-road",
+      "quote": "Fuel odour was noticed in borehole 14, beside a closed service station."
+     },
+     {
+      "file": "project-cedar-loop-road",
+      "quote": "Drilling stopped at that location, the township was told the same afternoon, and samples were sent for petroleum hydrocarbon testing."
+     }
+    ]
+   },
+   {
+    "text": "Toujours dans ce projet, environ 160 mètres cubes de sol ont ensuite été transportés vers un site d'élimination autorisé, selon le plan de l'entrepreneur.",
+    "proof": [
+     {
+      "file": "project-cedar-loop-road",
+      "quote": "About 160 cubic metres of soil were later taken to a licensed disposal site under the contractor's plan."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "ac81773f81634c382034c7e1d4fc6ffdf87a0d41740146f545cbad0385c0f0fa": {
+  "claims": [
+   {
+    "text": "We can have a drill on site within 10 business days of a signed agreement, once utility locates are cleared.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "We can have a drill on site within 10 business days of a signed agreement, once utility locates are cleared."
+     }
+    ]
+   },
+   {
+    "text": "Laboratory testing takes 10 business days, and the draft report follows 15 business days after the laboratory results.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "Laboratory testing takes 10 business days."
+     },
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "The draft report follows 15 business days after the laboratory results."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "cabc578d12f5d602bdadd1fe2c2d547df53eb5c3de204e4ae5617557f503ddbc": {
+  "claims": [
+   {
+    "text": "Every report passes three checks before the client sees it.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "Every report passes three checks before the client sees it."
+     }
+    ]
+   },
+   {
+    "text": "First, the author checks every number in the text against the borehole logs and laboratory sheets.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "First, the author checks every number in the text against the borehole logs and laboratory sheets."
+     }
+    ]
+   },
+   {
+    "text": "Second, an engineer who did not work on the project reviews the calculations.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "Second, an engineer who did not work on the project reviews the calculations."
+     }
+    ]
+   },
+   {
+    "text": "Third, Maren Kowalski reads the whole report and signs it.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "Third, Maren Kowalski reads the whole report and signs it."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "82c5fc459be4c9fe40ee529634c0a65f42024557d96b0390c7166e8ea6120688": {
+  "claims": [
+   {
+    "text": "Sylvie Charbonneau travaille en français et en anglais, et rédige des rapports dans les deux langues.",
+    "proof": [
+     {
+      "file": "cv-charbonneau",
+      "quote": "Works in French and English, and writes reports in both."
+     }
+    ]
+   },
+   {
+    "text": "Pour le projet du château d'eau du Lac-Doré, toutes les réunions avec la municipalité se sont tenues en français.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "Toutes les réunions avec la municipalité se sont tenues en français."
+     }
+    ]
+   },
+   {
+    "text": "Le rapport de ce projet, de 64 pages, a été rédigé en français, avec un sommaire en anglais.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "Le rapport de 64 pages a été rédigé en français, avec un sommaire en anglais."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "052e9a24222c9380cf726aac4d5d6145baccd9bd4bd51281a78087a536020cfd": {
+  "claims": [
+   {
+    "text": "Chaque rapport passe trois vérifications avant que le client le voie.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "Every report passes three checks before the client sees it."
+     }
+    ]
+   },
+   {
+    "text": "D'abord, l'auteur vérifie chaque chiffre du texte en le comparant aux journaux de forage et aux fiches de laboratoire.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "First, the author checks every number in the text against the borehole logs and laboratory sheets."
+     }
+    ]
+   },
+   {
+    "text": "Ensuite, un ingénieur qui n'a pas travaillé sur le projet révise les calculs.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "Second, an engineer who did not work on the project reviews the calculations."
+     }
+    ]
+   },
+   {
+    "text": "Enfin, Maren Kowalski lit le rapport en entier et le signe.",
+    "proof": [
+     {
+      "file": "manual-quality",
+      "quote": "Third, Maren Kowalski reads the whole report and signs it."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "1c1b72ec30ad2f454a940ea0eab1765193ffe3993335505dbcb26993be33d15b": {
+  "claims": [
+   {
+    "text": "Tom Beauchesne et trois techniciens de terrain ont suivi la formation de premiers soins standard avec RCR le 14 octobre 2023.",
+    "proof": [
+     {
+      "file": "certificate-field-training",
+      "quote": "Tom Beauchesne and three field technicians completed Standard First Aid with CPR on October 14, 2023."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "The field crew's first aid certificates from October 14, 2023 were valid for three years. Have they been renewed, and what are the new dates?"
+  }
+ },
+ "a4f61d6d501e2480c4af3b1d473727a7eaaf6b09479b9caa1b7a6b77e6a7e156": {
+  "claims": [
+   {
+    "text": "Tom Beauchesne and three field technicians completed Standard First Aid with CPR on October 14, 2023.",
+    "proof": [
+     {
+      "file": "certificate-field-training",
+      "quote": "Tom Beauchesne and three field technicians completed Standard First Aid with CPR on October 14, 2023."
+     }
+    ]
+   }
+  ],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "The crew's first aid certificates from October 14, 2023 were valid for three years. Have they been renewed, and when?"
+  }
+ },
+ "16adfb3e66d34e800be9dc7c1bdbaa025c808ee1807055e9ea9f5734e09a5147": {
+  "claims": [],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Is our firm certified to ISO 9001, and if so, which certificate and what is its expiry date?"
+  }
+ },
+ "263b8006f9ba001ca1882488f844faa8ae4305b813619430d6e5c87588d6edb6": {
+  "claims": [],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Is Quiet Ground Geotechnical certified to ISO 9001, and if so, where is the current certificate?"
+  }
+ },
+ "bc430b3ec616ff5ce5e1cdffeac20e424ac76c105d3c9bbfdd0f15d1c1bb28b0": {
+  "claims": [
+   {
+    "text": "Sylvie Charbonneau works in French and English, and writes reports in both.",
+    "proof": [
+     {
+      "file": "cv-charbonneau",
+      "quote": "Works in French and English, and writes reports in both."
+     }
+    ]
+   },
+   {
+    "text": "On the Lac-Doré water tower project, the report was written in French with a summary in English.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "Le rapport de 64 pages a été rédigé en français, avec un sommaire en anglais."
+     }
+    ]
+   },
+   {
+    "text": "On the same project, all meetings with the municipality were held in French.",
+    "proof": [
+     {
+      "file": "projet-lac-dore",
+      "quote": "Toutes les réunions avec la municipalité se sont tenues en français."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "65f535802af38bb5d8c477a44208a5f9018178d85a4e8d29b0382c109105d443": {
+  "claims": [
+   {
+    "text": "Nous pouvons avoir une foreuse sur place dans les 10 jours ouvrables suivant la signature de l'entente, une fois les localisations des services publics dégagées.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "We can have a drill on site within 10 business days of a signed agreement, once utility locates are cleared."
+     }
+    ]
+   },
+   {
+    "text": "Les essais de laboratoire prennent 10 jours ouvrables, et l'ébauche du rapport suit 15 jours ouvrables après les résultats de laboratoire.",
+    "proof": [
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "Laboratory testing takes 10 business days."
+     },
+     {
+      "file": "proposal-2025-standing-offer",
+      "quote": "The draft report follows 15 business days after the laboratory results."
+     }
+    ]
+   }
+  ],
+  "ask": null
+ },
+ "57d69d1b0419b8d456a9b4b37dfa4fa3b65398d94b0add4406f3d72aceaddaae": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "What are the greenhouse gas emissions from our drilling, and what do we do to reduce them? Is any of this written down?"
+  }
+ },
+ "221f66221ce1cb2a3d9536cf5467e0d0246789880c5982931462ef1c65ad437c": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "What are the greenhouse gas emissions of our drilling work, and what do we do to reduce them (for example with Corbeau Drilling's rigs)?"
+  }
+ },
+ "23a1694d1d7df97f93b562b702f638ce4dce771906eaac89102c73e2d0c85355": {
+  "claims": [],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Is Quiet Ground Geotechnical certified to ISO 9001, and if so, where is the current certificate?"
+  }
+ },
+ "a0e271830ee5c522b776684d62fa9edf1be1a84b15c460fc6e2e513648f58949": {
+  "claims": [],
+  "ask": {
+   "who": "Maren Kowalski",
+   "question": "Is Quiet Ground Geotechnical certified to ISO 9001, and if so, where is the current certificate and when does it expire?"
+  }
+ },
+ "635d49c8360e49f8df053f4a69253e59edb1b50a089c2b75fcb9f273efe6b1ad": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "Do we track greenhouse gas emissions from our drilling, and what do we do to reduce them (for example with Corbeau Drilling's rigs)?"
+  }
+ },
+ "07fb952c78977ecd4e0011ac9d333f098ce6f829582d346f0dee381841a50f4a": {
+  "claims": [],
+  "ask": {
+   "who": "Tom Beauchesne",
+   "question": "What are the greenhouse gas emissions of our drilling work, and what do we do to reduce them (for example with Corbeau Drilling's rigs)?"
+  }
+ }
+}

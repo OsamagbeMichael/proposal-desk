@@ -1,0 +1,16 @@
+.env*
+!.env.example
+.DS_Store
+node_modules/
+.next/
+.models/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+# Private notes: prices, plans and lessons stay on this Mac.
+PRODUCT.md
+LESSON.md
+DEPLOY.md
+HOW-IT-FITS.md
+video/
+AGENTS.md
