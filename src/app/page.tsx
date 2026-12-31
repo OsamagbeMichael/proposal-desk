@@ -25,9 +25,9 @@ function Start() {
   return (
     <main>
       <Poster>
-        <div className="text-[1.35rem] leading-tight font-extrabold md:text-[max(1rem,2.05vw)]">
-          <p>20 client questions.</p>
-          <p>Every answer has to come out of our own ground.</p>
+        <div className="text-[1.35rem] leading-tight font-extrabold md:text-[max(1rem,1.8vw)]">
+          <p>20 questions to win a contract.</p>
+          <p>An AI answers from our own files.</p>
         </div>
         <StartForm />
       </Poster>

@@ -10,7 +10,7 @@ export function StartForm() {
   const [error, setError] = useState<string | null>(null)
   return (
     <form action={(data) => go(async () => { const r = await startDesk(data.get('lang') === 'fr' ? 'fr' : 'en'); if (r.error) setError(r.error) })}>
-      <fieldset className="mt-2 flex flex-wrap items-center gap-x-4 text-[0.95rem] font-bold md:gap-x-6 md:text-[max(0.95rem,1.2vw)] md:mt-[max(0.5rem,3vw)] ">
+      <fieldset className="mt-2 flex flex-wrap items-center gap-x-4 text-[0.95rem] font-bold md:gap-x-6 md:text-[max(0.95rem,1.2vw)] md:mt-[max(0.5rem,1.8vw)] ">
         <legend className="float-left mr-4 leading-11">Client writes in</legend>
         {([['en', 'English'], ['fr', 'French']] as const).map(([v, name]) => (
           <label key={v} className="flex min-h-11 cursor-pointer items-center gap-2"><input type="radio" name="lang" value={v} defaultChecked={v === 'en'} className="size-5 accent-ochre" /><span className="pt-0.5">{name}</span></label>
