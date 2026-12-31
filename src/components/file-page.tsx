@@ -33,17 +33,17 @@ export function FilePage({ file, opened, onClose }: { file: FileView; opened: Op
   const pages = [...new Set(file.passages.map((p) => p.page))]
   const expired = file.validUntil !== null && file.validUntil < CLOSES
   return (
-    <section ref={pane} role="dialog" aria-label={file.title} className="page fixed inset-0 z-20 flex flex-col bg-[#dfe4dd] text-ink lg:absolute lg:rounded-md">
+    <section ref={pane} role="dialog" aria-label={file.title} className="page fixed inset-0 z-20 flex flex-col bg-ochre text-ink lg:absolute">
       <div className="flex items-start justify-between gap-4 px-5 pt-4 pb-3">
         <div>
-          <h2 className="text-lg leading-snug font-bold">{file.title}</h2>
-          <p className="text-sm text-soft">{KIND_NAMES[file.kind]}, {niceDate(file.dated)}{expired && <strong className="text-check">. Expired on {niceDate(file.validUntil!)}</strong>}</p>
+          <h2 className="font-display text-xl leading-snug font-extrabold">{file.title}</h2>
+          <p className="text-sm">{KIND_NAMES[file.kind]}, {niceDate(file.dated)}{expired && <strong className="text-check">. Expired on {niceDate(file.validUntil!)}</strong>}</p>
         </div>
-        <button ref={close} type="button" onClick={onClose} className="btn btn-ink shrink-0">Back to the box</button>
+        <button ref={close} type="button" onClick={onClose} className="btn btn-ink shrink-0">Back to the ground</button>
       </div>
       <div className="flex-1 overflow-y-auto overscroll-contain px-4 pb-6 sm:px-5" tabIndex={0} aria-label="Pages">
         {pages.map((n) => (
-          <article key={n} lang={file.lang} className="mb-4 bg-white px-6 py-7 font-page text-[17px] leading-relaxed shadow-sm sm:px-10">
+          <article key={n} lang={file.lang} className="mb-4 bg-white px-6 py-7 font-page text-[17px] leading-relaxed sm:px-10">
             {file.passages.filter((p) => p.page === n).map((p) => (
               <div key={p.id} className="mb-5">
                 <h3 className="mb-1 text-lg font-bold">{p.heading}</h3>

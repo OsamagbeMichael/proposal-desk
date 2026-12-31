@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
-import { Overpass, Shantell_Sans, STIX_Two_Text } from 'next/font/google'
+import { Anybody, Overpass, STIX_Two_Text } from 'next/font/google'
 import './globals.css'
 
 const overpass = Overpass({ subsets: ['latin'], variable: '--font-overpass' })
 const stix = STIX_Two_Text({ subsets: ['latin'], variable: '--font-stix' })
-const shantell = Shantell_Sans({ subsets: ['latin'], weight: '700', variable: '--font-shantell' })
+const anybody = Anybody({ subsets: ['latin'], axes: ['wdth'], variable: '--font-anybody' })
 
 export const metadata: Metadata = {
   title: 'Quiet Ground: proposal desk demo',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-CA" className={`${overpass.variable} ${stix.variable} ${shantell.variable}`}>
+    <html lang="en-CA" className={`${overpass.variable} ${stix.variable} ${anybody.variable}`}>
       <body>{children}</body>
     </html>
   )

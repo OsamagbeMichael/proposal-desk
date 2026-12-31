@@ -7,6 +7,7 @@ import { recovery } from '@/lib/rules'
 import { questions, tender } from '@/lib/tender'
 import { KINDS, type Answer, type Desk, type FileView, type Proof } from '@/lib/types'
 import { AnswerSheet } from './answer-sheet'
+import { Edge } from './edge'
 import { FilePage, type Opened } from './file-page'
 import { Tray } from './tray'
 
@@ -37,6 +38,7 @@ export function Workbench({ desk, files }: { desk: Desk; files: FileView[] }) {
 
   // Two drills at a time, in order, never the same hole twice (also not when React runs this twice in development).
   const begun = useRef(false)
+  useEffect(() => { scrollTo(0, 0) }, [])
   useEffect(() => {
     if (begun.current) return
     begun.current = true
@@ -70,49 +72,57 @@ export function Workbench({ desk, files }: { desk: Desk; files: FileView[] }) {
   const current = answers.find((a) => a.no === selected)!
   const file = opened && files.find((f) => f.slug === opened.file)
   return (
-    <main className="wrap pt-6">
-      <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
+    <main>
+      <header className="wrap flex flex-wrap items-end justify-between gap-x-12 gap-y-4 pt-5 pb-2 lg:flex-nowrap">
         <div>
-          <h1 className="text-3xl leading-tight font-bold">{tender.title[desk.lang]}</h1>
-          <p className="mt-1 text-dust">{tender.client}. You are Maren, the partner at Quiet Ground Geotechnical.</p>
+          <p className="font-display text-lg font-black" style={{ fontStretch: '130%' }}>Quiet Ground</p>
+          <h1 className="loud mt-2 text-2xl sm:text-3xl xl:text-4xl">{tender.title[desk.lang]}</h1>
+          <p className="mt-3">{tender.client}. You are Maren, the partner.</p>
         </div>
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-          <p aria-live="polite" className="tabular-nums">{approved} of {client.length} approved{filled !== null && `. Recovery ${filled}%`}</p>
-          <a className={`btn ${approved === client.length ? 'btn-pale' : 'btn-floor'}`} href="/export" download>Download Word file</a>
+        <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-2">
+          <p aria-live="polite" className="font-bold tabular-nums">{approved} of {client.length} approved{filled !== null && `. Recovery ${filled}%`}</p>
+          <a className={`btn ${approved === client.length ? 'btn-ink' : 'btn-line'}`} href="/export" download>Download Word file</a>
         </div>
       </header>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:items-start">
-        <div className="min-w-0">
-          <div className="relative">
-            <Tray answers={answers} selected={selected} onSelect={select} />
-            {opened && file && <FilePage key={`${opened.file}-${opened.sentences.join()}`} file={file} opened={opened} onClose={close} />}
+      <Edge className="text-soil" />
+      <div className="deep bg-soil">
+        <div className="mx-auto grid max-w-[1700px] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-start">
+          <div className="min-w-0">
+            <div className="relative">
+              <Tray answers={answers} selected={selected} onSelect={select} />
+              {opened && file && <FilePage key={`${opened.file}-${opened.sentences.join()}`} file={file} opened={opened} onClose={close} />}
+            </div>
+            <OwnQuestion onAsked={(a) => { put(a); select(a.no); void drill(a.no) }} />
           </div>
-          <OwnQuestion onAsked={(a) => { put(a); select(a.no); void drill(a.no) }} />
+          <div ref={sheet} tabIndex={-1} className="min-w-0 lg:sticky lg:top-0 lg:max-h-dvh lg:self-stretch lg:overflow-y-auto lg:bg-sheet">
+            <AnswerSheet key={selected} answer={current} lang={desk.lang} busy={busy.includes(selected)} openPage={opened?.sentences ?? []}
+              near={trouble[selected]?.near ?? []} problem={trouble[selected]?.problem ?? null} onChange={put} onOpen={openPage} onApproved={next} onRetry={() => void drill(selected)} />
+          </div>
         </div>
-        <div ref={sheet} tabIndex={-1} className="min-w-0 scroll-mt-4 lg:sticky lg:top-4 lg:max-h-[calc(100dvh-2rem)] lg:overflow-y-auto lg:rounded-md">
-          <AnswerSheet key={selected} answer={current} lang={desk.lang} busy={busy.includes(selected)} openPage={opened?.sentences ?? []}
-            near={trouble[selected]?.near ?? []} problem={trouble[selected]?.problem ?? null} onChange={put} onOpen={openPage} onApproved={next} onRetry={() => void drill(selected)} />
-        </div>
+        <Edge className="text-cobalt" turn={1} />
       </div>
 
-      <section className="mt-12">
-        <h2 className="text-2xl font-bold">The firm&apos;s files</h2>
-        <div className="mt-4 grid gap-x-8 gap-y-7 sm:grid-cols-2 lg:grid-cols-5">
-          {KINDS.map((kind) => (
-            <div key={kind}>
-              <h3 className="font-bold"><span aria-hidden className={`rock round rock-${kind} is-wet mb-2 block h-6 overflow-hidden rounded-xs`}><span className="wet" /></span>{KIND_NAMES[kind]}</h3>
-              <ul className="mt-1">
-                {files.filter((f) => f.kind === kind).map((f) => (
-                  <li key={f.slug}><button type="button" className="inline-flex min-h-8 cursor-pointer items-center text-left text-[15px] text-dust underline decoration-white/25 underline-offset-4 hover:text-white"
-                    onClick={(e) => { lastFocus.current = e.currentTarget; setOpened({ file: f.slug, sentences: [], from: null }); if (matchMedia('(min-width: 1024px)').matches) scrollTo({ top: 0 }) }}>{f.short}</button></li>
-                ))}
-              </ul>
-            </div>
-          ))}
+      <section className="deep bg-cobalt text-sheet">
+        <div className="wrap py-14 sm:py-20">
+          <h2 className="title">The firm&apos;s files</h2>
+          <div className="mt-8 grid gap-x-8 gap-y-9 sm:grid-cols-2 lg:grid-cols-5">
+            {KINDS.map((kind) => (
+              <div key={kind}>
+                <h3 className="font-display text-lg font-extrabold"><span aria-hidden className={`rock rock-${kind} is-wet snap-1 mb-3 block h-14`}><span className="wet" /></span>{KIND_NAMES[kind]}</h3>
+                <ul className="mt-1">
+                  {files.filter((f) => f.kind === kind).map((f) => (
+                    <li key={f.slug}><button type="button" className="inline-flex min-h-9 cursor-pointer items-center text-left underline decoration-sheet/40 underline-offset-4 hover:decoration-sheet"
+                      onClick={(e) => { lastFocus.current = e.currentTarget; setOpened({ file: f.slug, sentences: [], from: null }); if (matchMedia('(min-width: 1024px)').matches) scrollTo({ top: 0 }) }}>{f.short}</button></li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <form action={leaveDesk} className="mt-12"><button className="btn btn-floor">Start again</button></form>
         </div>
+        <Edge className="text-soil" turn={2} />
       </section>
-      <form action={leaveDesk} className="mt-10"><button className="btn btn-floor">Start again</button></form>
     </main>
   )
 }
@@ -122,13 +132,13 @@ function OwnQuestion({ onAsked }: { onAsked: (a: Answer) => void }) {
   const [error, setError] = useState<string | null>(null)
   const [sending, setSending] = useState(false)
   return (
-    <form className="mt-6" onSubmit={async (e) => {
+    <form className="px-4 pt-6 pb-10 text-sheet sm:px-8" onSubmit={async (e) => {
       e.preventDefault(); setSending(true); setError(null)
       const done = await askOwn(text).catch(() => ({ error: 'No connection. Try again.', answer: undefined }))
       setSending(false)
       if (done.answer) { setText(''); onAsked(done.answer) } else setError(done.error ?? 'Try again.')
     }}>
-      <label htmlFor="ask" className="font-bold">Ask the files your own question</label>
+      <label htmlFor="ask" className="font-display text-xl font-extrabold">Ask the files your own question</label>
       <div className="mt-2 flex flex-wrap gap-2 sm:flex-nowrap">
         <input id="ask" className="field" maxLength={300} placeholder="Have you worked near a railway?" value={text} onChange={(e) => setText(e.target.value)} />
         <button className="btn btn-floor shrink-0" disabled={sending || !text.trim()}>Search the files</button>

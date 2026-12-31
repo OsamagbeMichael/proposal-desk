@@ -12,15 +12,15 @@ function saidAloud(a: Row) {
   return `${a.state === 'approved' ? 'approved' : 'draft'}, from ${kinds}${fill === 'part' ? ', partly on file' : ''}${check}`
 }
 
-/** One channel: the core that was found, and a wooden block where there is none. */
-export function Core({ answer: a, slim }: { answer: Row; slim?: boolean }) {
+/** One channel: the core that was found, and a hole with words in it where there is none. */
+export function Core({ answer: a }: { answer: Row }) {
   const fill = fillOf(a)
   return (
-    <span className={`channel flex ${slim ? 'h-6' : 'h-7'} min-w-0 flex-1 ${a.state === 'approved' ? 'is-wet' : ''}`}>
+    <span className={`channel flex h-9 sm:h-10 min-w-0 flex-1 ${a.state === 'approved' ? 'is-wet' : ''}`}>
       {(fill === 'full' || fill === 'part') && (
         <span className="core flex min-w-0" style={{ width: fill === 'part' ? '66%' : '100%' }}>
           {a.claims.map((c, i) => (
-            <span key={i} data-piece={`${a.no}-${i}`} className={`rock round ${rock(c)} snap-${(a.no + i) % 3} min-w-4`} style={{ flex: `${Math.max(30, c.text.length)} 1 0` }}>
+            <span key={i} data-piece={`${a.no}-${i}`} className={`rock ${rock(c)} snap-${(a.no + i) % 3} min-w-4`} style={{ flex: `${Math.max(30, c.text.length)} 1 0` }}>
               <span className="wet" />
               {c.flag && !c.ok && <span className="paint-mark" />}
             </span>
@@ -28,7 +28,7 @@ export function Core({ answer: a, slim }: { answer: Row; slim?: boolean }) {
         </span>
       )}
       {(fill === 'none' || fill === 'part') && (
-        <span className="wood block-in my-0.5 ml-1 flex min-w-0 items-center truncate px-2 text-[13px] leading-none">
+        <span className="flex min-w-0 items-center truncate px-3 text-sm font-bold text-sheet">
           {fill === 'none' ? 'Nothing on file' : a.ask ? `Ask ${firstName(a.ask.who)}` : ''}
         </span>
       )}
@@ -36,24 +36,20 @@ export function Core({ answer: a, slim }: { answer: Row; slim?: boolean }) {
   )
 }
 
-export function Tray({ answers, selected, onSelect, slim }: { answers: Row[]; selected?: number; onSelect?: (no: number) => void; slim?: boolean }) {
+export function Tray({ answers, selected, onSelect }: { answers: Row[]; selected: number; onSelect: (no: number) => void }) {
   return (
-    <ol className="box grid gap-1.5" aria-label="The core box: one row for each question">
-      {answers.map((a) => {
-        const inside = <>
-          <span className="w-6 shrink-0 pt-0.5 text-right text-sm font-bold tabular-nums">{a.no}</span>
-          <span className="w-30 shrink-0 truncate pt-0.5 text-sm font-semibold sm:w-36">{a.short}</span>
-          <Core answer={a} slim={slim} />
-        </>
-        return (
-          <li key={a.no}>
-            {onSelect
-              ? <button type="button" aria-pressed={selected === a.no} aria-label={`Question ${a.no}, ${a.short}: ${saidAloud(a)}`} onClick={() => onSelect(a.no)}
-                  className={`flex w-full cursor-pointer items-center gap-2.5 rounded px-1 py-0.5 text-left ${selected === a.no ? 'bg-sheet' : 'hover:bg-white/35'}`}>{inside}</button>
-              : <span className="flex items-center gap-2.5 px-1">{inside}</span>}
-          </li>
-        )
-      })}
+    <ol className="box grid gap-[3px] py-[3px]" aria-label="The ground: one layer for each question">
+      {answers.map((a) => (
+        <li key={a.no}>
+          <button type="button" aria-pressed={selected === a.no} onClick={() => onSelect(a.no)} className="group flex w-full cursor-pointer items-stretch text-left">
+            <span className={`flex w-36 shrink-0 items-center gap-2 px-2 text-sm font-bold sm:w-48 sm:px-3 sm:text-base ${selected === a.no ? 'bg-ochre text-ink' : 'group-hover:bg-sheet/20'}`}>
+              <span className="w-5 shrink-0 text-right tabular-nums sm:w-6">{a.no}</span><span className="truncate">{a.short}</span>
+            </span>
+            <Core answer={a} />
+            <span className="sr-only">{saidAloud(a)}</span>
+          </button>
+        </li>
+      ))}
     </ol>
   )
 }

@@ -26,8 +26,8 @@ export function AnswerSheet({ answer: a, lang, busy, openPage, near, problem, on
   const stop = blocks(a.claims)
   const approved = a.state === 'approved'
   return (
-    <section className="sheet p-5 sm:p-8" aria-label={`Question ${a.no}`}>
-      <h2 lang={a.no <= 20 ? lang : undefined} className="text-2xl leading-snug font-bold text-pretty">{a.no}. {a.question}</h2>
+    <section className="sheet px-4 py-8 sm:px-8 sm:py-10" aria-label={`Question ${a.no}`}>
+      <h2 lang={a.no <= 20 ? lang : undefined} className="font-display text-2xl leading-snug font-extrabold text-pretty">{a.no}. {a.question}</h2>
 
       {a.state === 'waiting' && (problem ? (
         <div className="mt-5" role="status">
@@ -52,8 +52,8 @@ export function AnswerSheet({ answer: a, lang, busy, openPage, near, problem, on
       </ul>
 
       {a.ask && !approved && (
-        <div className="mt-6 rounded bg-[#ecd2a4] p-4">
-          <p className="font-marker text-lg">{a.claims.length ? 'Partly on file' : 'Nothing on file'}</p>
+        <div className="mt-6 bg-soil p-5 text-sheet">
+          <p className="loud text-2xl text-ochre">{a.claims.length ? 'Partly on file' : 'Nothing on file'}</p>
           <p className="mt-1"><strong>Ask {firstName(a.ask.who)}:</strong> {a.ask.question}</p>
         </div>
       )}
@@ -96,8 +96,8 @@ function SentenceRow({ claim: c, lang, approved, open, saving, onOpen, onEdit, o
     return { file, label: `${mine[0].short}, page ${pages.join(' and ')}` }
   })
   return (
-    <div className="flex gap-3.5">
-      <span aria-hidden className={`rock ${rock(c)} ${approved ? 'is-wet' : ''} mt-1 w-4 shrink-0 self-stretch overflow-hidden rounded-xs`}><span className="wet" /></span>
+    <div className="flex gap-4">
+      <span aria-hidden className={`rock ${rock(c)} ${approved ? 'is-wet' : ''} mt-1 w-7 shrink-0 self-stretch overflow-hidden`}><span className="wet" /></span>
       <div className="min-w-0 flex-1">
         {files.length ? files.map(({ file, label }, i) => (
           <button key={file} type="button" onClick={(e) => { e.currentTarget.focus(); onOpen(file) }} className="group block min-h-8 w-full cursor-pointer text-left">
