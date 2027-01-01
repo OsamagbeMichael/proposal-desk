@@ -1,35 +1,36 @@
 import type { Answer } from '@/lib/types'
-import { fillOf, firstName, KIND_NAMES, rock } from '@/lib/looks'
+import rowDry from '@/pictures/row-dry.jpg'
+import rowWet from '@/pictures/row-wet.jpg'
+import { fillOf, firstName, KIND_NAMES } from '@/lib/looks'
 
 type Row = Pick<Answer, 'no' | 'short' | 'state' | 'claims' | 'ask'>
 
-function saidAloud(a: Row) {
+/** The one thing the partner needs to know about a row. */
+function status(a: Row) {
   const fill = fillOf(a)
-  if (fill === 'waiting') return 'not drilled yet'
-  if (fill === 'none') return 'nothing on file'
-  const kinds = [...new Set(a.claims.map((c) => (c.proof[0] ? KIND_NAMES[c.proof[0].kind].toLowerCase() : 'your own words')))].join(', ')
-  const check = a.claims.some((c) => c.flag && !c.ok) ? ', something to check' : ''
-  return `${a.state === 'approved' ? 'approved' : 'draft'}, from ${kinds}${fill === 'part' ? ', partly on file' : ''}${check}`
+  if (fill === 'waiting') return ''
+  if (a.state === 'approved') return 'Approved'
+  if (fill === 'none') return 'Nothing on file'
+  if (fill === 'part' && a.ask) return `Ask ${firstName(a.ask.who)}`
+  return a.claims.some((c) => c.flag && !c.ok) ? 'Check' : 'Ready'
 }
 
-/** One channel: the core that was found, and a hole with words in it where there is none. */
-export function Core({ answer: a }: { answer: Row }) {
+function saidAloud(a: Row) {
+  if (fillOf(a) === 'waiting') return 'not drafted yet'
+  const kinds = [...new Set(a.claims.map((c) => (c.proof[0] ? KIND_NAMES[c.proof[0].kind].toLowerCase() : 'your own words')))].join(', ')
+  return `${kinds && `from ${kinds}`}${a.claims.some((c) => c.flag && !c.ok) ? ', something to check' : ''}`
+}
+
+/** One channel: the core that was found, one piece for each sentence, and an empty end where the files ran out. */
+function Core({ answer: a }: { answer: Row }) {
   const fill = fillOf(a)
   return (
-    <span className={`channel flex h-9 sm:h-10 min-w-0 flex-1 ${a.state === 'approved' ? 'is-wet' : ''}`}>
+    <span className={`channel my-[5px] flex min-w-0 flex-1 ${a.state === 'approved' ? 'is-wet' : ''}`}>
       {(fill === 'full' || fill === 'part') && (
-        <span className="core flex min-w-0" style={{ width: fill === 'part' ? '66%' : '100%' }}>
+        <span className="core flex min-w-0 gap-[3px]" style={{ width: fill === 'part' ? '66%' : '100%' }}>
           {a.claims.map((c, i) => (
-            <span key={i} data-piece={`${a.no}-${i}`} className={`rock ${rock(c)} snap-${(a.no + i) % 3} min-w-4`} style={{ flex: `${Math.max(30, c.text.length)} 1 0` }}>
-              <span className="wet" />
-              {c.flag && !c.ok && <span className="paint-mark" />}
-            </span>
+            <span key={i} data-piece={`${a.no}-${i}`} className="rock min-w-3" style={{ flex: `${Math.max(30, c.text.length)} 1 0`, backgroundPosition: `${(a.no * 37 + i * 23) % 100}% 0` }}><span className="wet" /></span>
           ))}
-        </span>
-      )}
-      {(fill === 'none' || fill === 'part') && (
-        <span className="flex min-w-0 items-center truncate px-3 text-sm font-bold text-sheet">
-          {fill === 'none' ? 'Nothing on file' : a.ask ? `Ask ${firstName(a.ask.who)}` : ''}
         </span>
       )}
     </span>
@@ -38,18 +39,22 @@ export function Core({ answer: a }: { answer: Row }) {
 
 export function Tray({ answers, selected, onSelect }: { answers: Row[]; selected: number; onSelect: (no: number) => void }) {
   return (
-    <ol className="box grid gap-[3px] py-[3px]" aria-label="The ground: one layer for each question">
-      {answers.map((a) => (
-        <li key={a.no}>
-          <button type="button" aria-pressed={selected === a.no} onClick={() => onSelect(a.no)} className="group flex w-full cursor-pointer items-stretch text-left">
-            <span className={`flex w-36 shrink-0 items-center gap-2 px-2 text-sm font-bold sm:w-48 sm:px-3 sm:text-base ${selected === a.no ? 'bg-ochre text-ink' : 'group-hover:bg-sheet/20'}`}>
-              <span className="w-5 shrink-0 text-right tabular-nums sm:w-6">{a.no}</span><span className="truncate">{a.short}</span>
-            </span>
-            <Core answer={a} />
-            <span className="sr-only">{saidAloud(a)}</span>
-          </button>
-        </li>
-      ))}
+    <ol className="py-4 text-sheet" style={{ '--dry': `url(${rowDry.src})`, '--wet': `url(${rowWet.src})` } as React.CSSProperties} aria-label="The 20 answers, one row for each question">
+      {answers.map((a) => {
+        const on = selected === a.no, said = status(a)
+        return (
+          <li key={a.no}>
+            <button type="button" aria-pressed={on} onClick={() => onSelect(a.no)} className={`grid w-full cursor-pointer grid-cols-[minmax(0,1fr)_38%] items-stretch gap-x-3 px-5 text-left sm:flex sm:px-10 ${on ? 'bg-sheet text-ink' : 'hover:bg-sheet/8'}`}>
+              <span className="flex min-h-11 shrink-0 items-center gap-3 sm:w-48">
+                <span className="w-6 shrink-0 text-right tabular-nums">{a.no}</span><span className="truncate">{a.short}</span>
+              </span>
+              <Core answer={a} />
+              <span className={`col-span-2 -mt-1 flex items-center pb-1.5 pl-[2.1rem] text-[15px] sm:mt-0 sm:w-32 sm:shrink-0 sm:pb-0 sm:pl-2 ${said === 'Ready' || said === 'Approved' || !said ? 'opacity-75' : 'font-medium'}`}>{said}</span>
+              <span className="sr-only">{saidAloud(a)}</span>
+            </button>
+          </li>
+        )
+      })}
     </ol>
   )
 }

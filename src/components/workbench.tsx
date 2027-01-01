@@ -7,7 +7,6 @@ import { recovery } from '@/lib/rules'
 import { questions, tender } from '@/lib/tender'
 import { KINDS, type Answer, type Desk, type FileView, type Proof } from '@/lib/types'
 import { AnswerSheet } from './answer-sheet'
-import { Edge } from './edge'
 import { FilePage, type Opened } from './file-page'
 import { Tray } from './tray'
 
@@ -73,21 +72,20 @@ export function Workbench({ desk, files }: { desk: Desk; files: FileView[] }) {
   const file = opened && files.find((f) => f.slug === opened.file)
   return (
     <main>
-      <header className="wrap flex flex-wrap items-end justify-between gap-x-12 gap-y-4 pt-5 pb-2 lg:flex-nowrap">
+      <header className="wrap flex flex-wrap items-end justify-between gap-x-12 gap-y-5 pt-6 pb-8 lg:flex-nowrap">
         <div>
-          <p className="font-display text-lg font-black" style={{ fontStretch: '130%' }}>Quiet Ground</p>
-          <h1 className="loud mt-2 text-2xl sm:text-3xl xl:text-4xl">{tender.title[desk.lang]}</h1>
-          <p className="mt-3">{tender.client}. You are Maren, the partner.</p>
+          <p className="name">Quiet Ground</p>
+          <h1 className="mt-6 text-3xl leading-tight font-display tracking-[-0.015em] [word-spacing:0.06em] text-balance sm:text-[2.6rem]">{tender.title[desk.lang]}</h1>
+          <p className="mt-2 text-soft">{tender.client}. You are Maren, the partner.</p>
         </div>
         <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-2">
-          <p aria-live="polite" className="font-bold tabular-nums">{approved} of {client.length} approved{filled !== null && `. Recovery ${filled}%`}</p>
-          <a className={`btn ${approved === client.length ? 'btn-ink' : 'btn-line'}`} href="/export" download>Download Word file</a>
+          <p aria-live="polite" className="tabular-nums">{approved} of {client.length} approved{filled !== null && `. Recovery ${filled}%`}</p>
+          <a className={`btn ${approved === client.length ? 'btn-main' : 'btn-line'}`} href="/export" download>Download Word file</a>
         </div>
       </header>
 
-      <Edge className="text-soil" />
-      <div className="deep bg-soil">
-        <div className="mx-auto grid max-w-[1700px] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-start">
+      <div className="deep bg-night">
+        <div className="mx-auto grid max-w-[1600px] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-start">
           <div className="min-w-0">
             <div className="relative">
               <Tray answers={answers} selected={selected} onSelect={select} />
@@ -100,16 +98,15 @@ export function Workbench({ desk, files }: { desk: Desk; files: FileView[] }) {
               near={trouble[selected]?.near ?? []} problem={trouble[selected]?.problem ?? null} onChange={put} onOpen={openPage} onApproved={next} onRetry={() => void drill(selected)} />
           </div>
         </div>
-        <Edge className="text-cobalt" turn={1} />
       </div>
 
-      <section className="deep bg-cobalt text-sheet">
-        <div className="wrap py-14 sm:py-20">
+      <section className="deep bg-night text-sheet">
+        <div className="wrap border-t border-sheet/15 py-20 sm:py-28">
           <h2 className="title">The firm&apos;s files</h2>
           <div className="mt-8 grid gap-x-8 gap-y-9 sm:grid-cols-2 lg:grid-cols-5">
             {KINDS.map((kind) => (
               <div key={kind}>
-                <h3 className="font-display text-lg font-extrabold"><span aria-hidden className={`rock rock-${kind} is-wet snap-1 mb-3 block h-14`}><span className="wet" /></span>{KIND_NAMES[kind]}</h3>
+                <h3 className="text-xl font-display">{KIND_NAMES[kind]}</h3>
                 <ul className="mt-1">
                   {files.filter((f) => f.kind === kind).map((f) => (
                     <li key={f.slug}><button type="button" className="inline-flex min-h-9 cursor-pointer items-center text-left underline decoration-sheet/40 underline-offset-4 hover:decoration-sheet"
@@ -119,9 +116,8 @@ export function Workbench({ desk, files }: { desk: Desk; files: FileView[] }) {
               </div>
             ))}
           </div>
-          <form action={leaveDesk} className="mt-12"><button className="btn btn-floor">Start again</button></form>
+          <form action={leaveDesk} className="mt-12"><button className="btn btn-deep">Start again</button></form>
         </div>
-        <Edge className="text-soil" turn={2} />
       </section>
     </main>
   )
@@ -132,18 +128,18 @@ function OwnQuestion({ onAsked }: { onAsked: (a: Answer) => void }) {
   const [error, setError] = useState<string | null>(null)
   const [sending, setSending] = useState(false)
   return (
-    <form className="px-4 pt-6 pb-10 text-sheet sm:px-8" onSubmit={async (e) => {
+    <form className="px-5 pt-8 pb-12 text-sheet sm:px-10" onSubmit={async (e) => {
       e.preventDefault(); setSending(true); setError(null)
       const done = await askOwn(text).catch(() => ({ error: 'No connection. Try again.', answer: undefined }))
       setSending(false)
       if (done.answer) { setText(''); onAsked(done.answer) } else setError(done.error ?? 'Try again.')
     }}>
-      <label htmlFor="ask" className="font-display text-xl font-extrabold">Ask the files your own question</label>
+      <label htmlFor="ask" className="text-xl font-display">Ask the files your own question</label>
       <div className="mt-2 flex flex-wrap gap-2 sm:flex-nowrap">
         <input id="ask" className="field" maxLength={300} placeholder="Have you worked near a railway?" value={text} onChange={(e) => setText(e.target.value)} />
-        <button className="btn btn-floor shrink-0" disabled={sending || !text.trim()}>Search the files</button>
+        <button className="btn btn-deep shrink-0" disabled={sending || !text.trim()}>Search the files</button>
       </div>
-      {error && <p role="alert" className="mt-2 font-semibold text-mark">{error}</p>}
+      {error && <p role="alert" className="mt-2 font-medium">{error}</p>}
     </form>
   )
 }
